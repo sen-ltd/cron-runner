@@ -203,3 +203,10 @@ kubernetes CronJob, Temporal, etc.). This is the "three-job sidecar" size.
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/cron-runner/
+- 📝 dev.to: https://dev.to/sendotltd/writing-cron-semantics-in-100-lines-of-typescript-45k7
+<!-- /sen-publish:links -->
